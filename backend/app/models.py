@@ -1,7 +1,6 @@
 from sqlalchemy import Column, Integer, String, Float, DateTime, Boolean
 from sqlalchemy.ext.declarative import declarative_base
 from datetime import datetime
-from geoalchemy2 import Geometry
 
 Base = declarative_base()
 
@@ -18,4 +17,3 @@ class VehicleTelemetry(Base):
     route_id = Column(String, nullable=True)
     destination = Column(String, nullable=True)
     occupancy = Column(Integer, nullable=True)
-    geom = Column(Geometry('POINT', srid=4326))
